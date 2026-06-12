@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"c:/Users/islam/Desktop/saad/src/app/\\(myproject\\)\" -name \"page.tsx\" -o -name \"layout.tsx\")",
+      "Bash(ls -la \"c:/Users/islam/Desktop/saad/src/app/\\(myproject\\)/\")",
+      "Bash(ls -lah /c/Users/islam/Desktop/saad/*.md)",
+      "Bash(git add:*)",
+      "Bash(npm install:*)",
+      "Bash(git commit:*)",
+      "Read(//c/Users/islam/Desktop/Be3o_PostgreSQL_v2/**)",
+      "Bash(xargs grep:*)",
+      "Bash(git reset:*)"
+    ]
+  }
+}

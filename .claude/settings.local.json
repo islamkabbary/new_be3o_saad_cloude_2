@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(env|example|md|yml|yaml|json\\)$\")",
+      "Bash(npm run:*)"
+    ]
+  }
+}
